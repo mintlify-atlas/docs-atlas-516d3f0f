@@ -1,0 +1,64 @@
+{
+  "projectType": "general",
+  "projectName": "ColorMe",
+  "projectDescription": "Browser extension that lets you customize browser colors and explore color theory",
+  "theme": "palm",
+  "primaryColor": "#0665fc",
+  "lightColor": "#7cb4fc",
+  "darkColor": "#04a4ec",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Getting Started",
+        "pages": [
+          "introduction",
+          "installation"
+        ]
+      },
+      {
+        "group": "User Guide",
+        "pages": [
+          "user-guide/using-the-popup",
+          "user-guide/saving-colors",
+          "user-guide/switching-modes"
+        ]
+      },
+      {
+        "group": "Developer Guide",
+        "pages": [
+          "development/setup",
+          "development/building",
+          "development/adding-features"
+        ]
+      },
+      {
+        "group": "Reference",
+        "pages": [
+          "reference/components",
+          "reference/api"
+        ]
+      },
+      {
+        "group": "Support",
+        "pages": [
+          "support/troubleshooting",
+          "support/faq"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Interactive color wheel picker",
+    "Switch between light and dark modes",
+    "Save and restore favorite colors",
+    "Live browser theming",
+    "Cross-browser support (Firefox, Chrome, Opera, Edge)"
+  ],
+  "publicApiSurface": [
+    "Popup component with color wheel interface",
+    "ColorTable component for saved colors",
+    "background_script.ts (setTheme, changeMode, updateColor)",
+    "storage utility",
+    "Background script with tab management"
+  ]
+}
